@@ -71,7 +71,7 @@ languages:   English · Tamil · Spanish · Dutch
 #### ⚽ TactiTrack
 **`92% player identification`** · [repo →](https://github.com/sibi15/TactiTrack)
 
-Football analytics from match video: YOLOv8 detects and tracks players and the ball, perspective correction turns pixels into real speed and distance, and jersey colours assign players to teams.
+Football analytics from match video: YOLOv8 detects and tracks players and the ball, perspective correction turns pixels into real speed and distance, and jersey colours assign players to teams. Extends [Abdullah Tarek's](https://github.com/abdullahtarek) open-source pipeline.
 
 `YOLOv8` `OpenCV` `Roboflow` `Python`
 
@@ -101,9 +101,9 @@ Fills in a blanked-out city road map from street-level photos: one-way direction
 <td width="50%" valign="top">
 
 #### 🛰️ Oil Spill Detection
-**`Capstone · U-Net F1 0.92 on SAR`** · [repo →](https://github.com/sibi15/oil-spill-detection) · [live demo →](https://oil-spill-frontend.vercel.app)
+**`Capstone · team of 2 · U-Net F1 0.92 on SAR`** · [repo →](https://github.com/sibi15/oil-spill-detection) · [live demo →](https://oil-spill-frontend.vercel.app)
 
-Pixel-level segmentation of oil spills in SAR and infrared satellite imagery with U-Net and DeepLabv3, served through a React and Flask app that answers in under three seconds.
+Pixel-level segmentation of oil spills in SAR and infrared satellite imagery. I built the U-Net, DeepLabv3 and CNN models and the React front end; [Sowmya Sriram](https://github.com/sowmya0948) built the Flask API and deployment.
 
 `U-Net` `DeepLabv3` `TensorFlow` `Flask` `React`
 
