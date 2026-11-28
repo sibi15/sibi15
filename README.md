@@ -28,7 +28,7 @@ focus:       computer vision · ML · football data
 hackathon:   3rd place, JADS geospatial 2026
 coaching:    UEFA C (English FA Level 2)
 certs:       NVIDIA NCA-GENL · AWS CCP
-languages:   English · Tamil
+languages:   English · Tamil · Spanish · Dutch
 ```
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0b3d2e?style=for-the-badge&logo=vercel&logoColor=white)](https://sibi-karthik-portfolio.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sibi-karthik-c-v/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sibikarthik1@gmail.com)
