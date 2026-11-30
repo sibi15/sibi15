@@ -14,7 +14,7 @@ I'm a **data scientist and machine learning engineer** in Eindhoven, finishing a
 
 I like the whole path from raw data to a model people use: cleaning and analysing it, testing ideas statistically, then building and deploying. Most of that has been **computer vision**: satellite imagery, medical scans, insurance photos, and perception and strategy software for **Tech United's** humanoid football robots.
 
-The other half of me is **football**. I hold a UEFA C licence, coached a student team in Eindhoven through a promotion campaign, and built **TactiTrack** to track players from match video. Football analytics is where the two halves meet.
+The other half of me is **football**. I hold a UEFA C licence, coached a student team in Eindhoven through the first half of a promotion campaign, and built **TactiTrack** to track players from match video. Football analytics is where the two halves meet.
 
 </td>
 <td width="40%" valign="top">
