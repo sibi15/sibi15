@@ -12,7 +12,7 @@
 
 I'm a **data scientist and machine learning engineer** in Eindhoven, finishing an MSc in Data Science & AI at **TU/e**. My thesis at **ASML Research** asks how image-to-image models degrade when they get less measurement input, and whether that degradation is predictable.
 
-I like the whole path from raw data to a model people use: cleaning and analysing it, testing ideas statistically, then building and deploying. Most of that has been **computer vision**: satellite imagery, medical scans, insurance photos, and perception and strategy software for **Tech United's** humanoid football robots.
+I like the whole path from raw data to a model people use: cleaning and analysing it, testing ideas statistically, then building and deploying. Most of that has been **computer vision**: satellite imagery, medical scans, insurance photos, and contributions to the perception and strategy software for **Tech United's** humanoid football robots.
 
 The other half of me is **football**. I hold a UEFA C licence, coached a student team in Eindhoven through the first half of a promotion campaign, and built **TactiTrack** to track players from match video. Football analytics is where the two halves meet.
 
