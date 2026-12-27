@@ -101,9 +101,9 @@ Fills in a blanked-out city road map from street-level photos: one-way direction
 <td width="50%" valign="top">
 
 #### 🛰️ Oil Spill Detection
-**`Capstone · team of 2 · U-Net F1 0.92 on SAR`** · [repo →](https://github.com/sibi15/oil-spill-detection) · [live demo →](https://oil-spill-frontend.vercel.app)
+**`Capstone · U-Net F1 0.92 on SAR`** · [repo →](https://github.com/sibi15/oil-spill-detection) · [live demo →](https://oil-spill-frontend.vercel.app)
 
-Pixel-level segmentation of oil spills in SAR and infrared satellite imagery. I built the U-Net, DeepLabv3 and CNN models and the React front end; a teammate built the Flask API and deployment.
+Pixel-level segmentation of oil spills in SAR and infrared satellite imagery. I built the U-Net, DeepLabv3 and CNN models, the React front end, and the Flask API and deployment.
 
 `U-Net` `DeepLabv3` `TensorFlow` `Flask` `React`
 
