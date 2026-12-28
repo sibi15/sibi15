@@ -21,7 +21,7 @@ The other half of me is **football**. I hold a UEFA C licence, coached a student
 
 ```yaml
 based_in:    Eindhoven, NL
-studying:    MSc Data Science & AI @ TU/e (to Jul 2027)
+studying:    MSc Data Science & AI @ TU/e (to Aug 2027)
 thesis:      ASML Research
 previously:  ASML · Tech United Eindhoven
 focus:       computer vision · ML · football data
