@@ -21,7 +21,7 @@ The other half of me is **football**. I hold a UEFA C licence, coached a student
 
 ```yaml
 based_in:    Eindhoven, NL
-studying:    MSc Data Science & AI @ TU/e
+studying:    MSc Data Science & AI @ TU/e (to Jul 2027)
 thesis:      ASML Research
 previously:  ASML · Tech United Eindhoven
 focus:       computer vision · ML · football data
@@ -51,7 +51,7 @@ languages:   English · Tamil · Spanish · Dutch
      │   🤖 Software Engineer, Strategy & Vision · Tech United Eindhoven
      │   ⚽ P4 Head Coach · E.S.V.V. Pusphaira, Eindhoven
      │   🎓 B.Tech Computer Science and Engineering · VIT Vellore (CGPA 8.81/10)
-     │   🧾 Deep Learning Developer Intern · Civilytix, Vellore (LLMs for tender management)
+     │   🧾 Deep Learning Developer Intern · Civilytix, Vellore (LLMs and LangChain for tender management)
      │
 2024 ●─── 💻 Data Science & ML Intern · Common Sense Software Solutions
      │   ✍️  Sports analytics writer · Samford University (published EFL analysis)
@@ -80,9 +80,9 @@ Football analytics from broadcast video: a fine-tuned YOLO detector tracks playe
 <td width="50%" valign="top">
 
 #### 🧠 Sitting on the Fence: Hedging in LLMs
-**`TU/e research project · team of 5`** · [repo →](https://github.com/sibi15/hedge-direction)
+**`Paper in preparation · team of 5`** · [repo →](https://github.com/sibi15/hedge-direction)
 
-Is hedging ("it depends…") mediated by a single direction in a language model's residual stream? Ablating it removes hedging across seven open models (Qwen2.5 1.5B to 32B, Mistral-7B, Gemma-2-9B), checked against random and shuffled-label controls.
+Is hedging ("it depends…") mediated by a single direction in a language model's residual stream? Ablating it removes hedging across seven open models (Qwen2.5 1.5B to 32B, Mistral-7B, Gemma-2-9B), checked against random and shuffled-label controls. Began as a TU/e course project and is now being prepared for a conference submission; I ran the model training and experiments.
 
 `PyTorch` `Interpretability` `Activation steering`
 
