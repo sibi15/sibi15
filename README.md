@@ -51,6 +51,7 @@ languages:   English · Tamil · Spanish · Dutch
      │   🤖 Software Engineer, Strategy & Vision · Tech United Eindhoven
      │   ⚽ P4 Head Coach · E.S.V.V. Pusphaira, Eindhoven
      │   🎓 B.Tech Computer Science and Engineering · VIT Vellore (CGPA 8.81/10)
+     │   🧾 Deep Learning Developer Intern · Civilytix, Vellore (LLMs for tender management)
      │
 2024 ●─── 💻 Data Science & ML Intern · Common Sense Software Solutions
      │   ✍️  Sports analytics writer · Samford University (published EFL analysis)
