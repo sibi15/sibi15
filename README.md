@@ -82,7 +82,7 @@ Football analytics from broadcast video: a fine-tuned YOLO detector tracks playe
 #### 🧠 Sitting on the Fence: Hedging in LLMs
 **`Paper in preparation · team of 5`** · [repo →](https://github.com/sibi15/hedge-direction)
 
-Is hedging ("it depends…") mediated by a single direction in a language model's residual stream? Ablating it removes hedging across seven open models (Qwen2.5 1.5B to 32B, Mistral-7B, Gemma-2-9B), checked against random and shuffled-label controls. Began as a TU/e course project and is now being prepared for a conference submission; I ran the model training and experiments.
+Is hedging ("it depends…") mediated by a single direction in a language model's residual stream? Ablating it turns 89–100% of hedged answers direct across seven open models (Qwen2.5 1.5B to 32B, Mistral-7B, Gemma-2-9B), against 5–17% for random directions. Began as a TU/e course project and is now being prepared for a conference submission; I ran the model training and experiments.
 
 `PyTorch` `Interpretability` `Activation steering`
 
