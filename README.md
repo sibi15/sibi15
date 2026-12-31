@@ -70,7 +70,7 @@ languages:   English · Tamil · Spanish · Dutch
 <td width="50%" valign="top">
 
 #### ⚽ TactiTrack
-**`0.9 m map error · 32 tests · CI · Docker`** · [repo →](https://github.com/sibi15/TactiTrack)
+**`0.9 m map error · 32 tests · CI · Docker`** · [repo →](https://github.com/sibi15/TactiTrack) · [results →](https://huggingface.co/spaces/sibi15/TactiTrack)
 
 Football analytics from broadcast video, packaged as a tested Python CLI: a fine-tuned YOLO detector tracks players and the ball, jersey colours split the teams, and possession, speed and distance are computed per player. My top-down tactical map follows the camera with frame-to-frame homographies and calibrates the pitch from its markings (0.9 m average error, against up to 33 m before), and a second high-resolution pass finds the ball in 64% of frames instead of 30%. Detection and tracking extend [Abdullah Tarek's](https://github.com/abdullahtarek) open-source pipeline.
 
