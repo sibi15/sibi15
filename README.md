@@ -44,7 +44,7 @@ languages:   English · Tamil · Spanish · Dutch
 ```text
 2026 ●─── 🔬 MSc thesis · ASML Research: degradation of image-to-image models
      │   💼 Software Development Intern · ASML, Veldhoven (Mar to Aug)
-     │   🥉 3rd place · HERE Technologies & DSxConnect geospatial hackathon, JADS
+     │   🥉 3rd place · HERE Technologies & DS Connect geospatial hackathon, JADS
      │   📄 Paper: is hedging in LLMs mediated by a single direction? (TU/e)
      │
 2025 ●─── 🇳🇱 MSc Data Science & AI · TU Eindhoven
