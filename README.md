@@ -140,7 +140,8 @@ Two-stage medical imaging pipeline: a first model identifies the scan type (X-ra
 
 | Project | What it is |
 |---|---|
-| [Travelling Tournament Problem](https://github.com/sibi15/traveling-tournament-problem) | Sports scheduling at TU/e: exact CP-SAT against a genetic algorithm on NL4 to NL10 benchmarks |
+| [Travelling Tournament Problem](https://github.com/sibi15/traveling-tournament-problem) | Sports scheduling at TU/e: my genetic algorithm solves every NL4 to NL10 benchmark in under 3 seconds, against exact CP-SAT |
+| [Global Insights Dashboard](https://github.com/sibi15/cia-world-factbook-dashboard) | Linked Dash and Plotly views of 78 CIA World Factbook indicators for 259 countries (TU/e, team of four), [live on Render](https://cia-world-factbook-dashboard.onrender.com/) |
 | [xG Match Outcome Prediction](https://github.com/sibi15/xG-match-outcome-prediction) | Simulates 10,000 games from per-shot xG to estimate win, draw and loss probabilities |
 | [EFL 2023/24 Prediction](https://github.com/sibi15/efl-2023-24-prediction) | Pythagorean Expectation model for the Championship, [published by Samford University](https://www.samford.edu/sports-analytics/fans/2024/How-reliable-is-Pythagorean-Expectation-to-predict-the-result-of-the-202324-EFL-Soccer-Championship) |
 | [EPL 2020/21 Season Analysis](https://github.com/sibi15/epl-2020-21-season-analysis) | Team performance, player statistics and match outcome trends |
